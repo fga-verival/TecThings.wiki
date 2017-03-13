@@ -1,4 +1,4 @@
-# Welcome to the TcThings wiki!
+# Welcome to the TecThings wiki!
 
 
 
