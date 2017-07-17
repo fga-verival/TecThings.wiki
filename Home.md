@@ -1,4 +1,4 @@
-# Benvindos à WIJI TechThings da disciplinas VV
+# Benvindos à WIkI TechThings da disciplinas VV
 
 
 
